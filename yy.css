@@ -1,0 +1,54 @@
+body {
+  background: linear-gradient(135deg, #dbeafe, #ede9fe, #ffffff);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+}
+
+.nav-link {
+  color: #e0e7ff !important;
+  margin: 0 8px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffffff !important;
+  transform: scale(1.05);
+}
+
+.carousel-item img {
+  height: 450px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background: rgba(0,0,0,0.5);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(124, 58, 237, 0.3);
+}
+
+.btn-custom {
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  color: white;
+  border-radius: 20px;
+}
+
+footer {
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  color: white;
+  padding: 15px;
+  margin-top: 40px;
+}
